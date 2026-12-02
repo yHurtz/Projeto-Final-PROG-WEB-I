@@ -70,3 +70,16 @@
     color: var(--cor-destaque);
     cursor: pointer;
 }
+
+
+.message-register {
+    color: var(--cor-conteudo);
+    font-size: 12px;
+    padding: 15px;
+}
+
+
+#register {
+    color: var(--cor-destaque);
+    text-decoration: underline;
+}

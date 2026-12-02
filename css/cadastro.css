@@ -70,3 +70,9 @@
     color: var(--cor-destaque);
     cursor: pointer;
 }
+
+#message {
+    color: rgb(253, 70, 70);
+    font-size: 14px;
+    padding: 5px 0 0 0;
+}

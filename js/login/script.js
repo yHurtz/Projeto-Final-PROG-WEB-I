@@ -31,20 +31,18 @@ formLogin.addEventListener("submit", function (e) {
     }
 
     // Verificação dos dados cadastrados
-    const usuario = JSON.parse(localStorage.getItem("usuario"));
+    const usuarios = JSON.parse(localStorage.getItem("usuarios"));
 
-    if (!usuario) {
-        mensagem.textContent = "Usuário não encontrado!";
-        return;
+    const usuarioEncontrado = usuarios.find(usuario =>
+        usuario.email === email && usuario.senha === senha
+    );
+
+    if (!usuarioEncontrado) {
+        mensagem.textContent = "E-mail ou senha incorretos";
     }
 
-    if (usuario.email !== email || usuario.senha !== senha) {
-        mensagem.textContent = "Email ou senha incorretos!";
-        return;
-    }
+    window.location.href = "painel.html";
 
-    mensagem.textContent = "Login realizado com sucesso!";
 
-    window.location.href = "home.html";
 
 });

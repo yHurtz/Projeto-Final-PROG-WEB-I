@@ -45,7 +45,35 @@ formCadastro.addEventListener("submit", function (e) {
         return;
     }
 
-    mensagem.textContent = "Validações realizadas com sucesso!";
+    let usuarios = JSON.parse(localStorage.getItem("usuarios")) || [];
+
+
+    const emailExiste = usuarios.some(usuario =>
+        usuario.email === emailValue
+    );
+
+
+    if (emailExiste) {
+        mensagem.textContent = "Esse E-mail já está cadastrado!";
+        return;
+    }
+
+
+    const novoUsuario = {
+        nome: nomeValue,
+        email: emailValue,
+        senha: senhaValue
+    };
+
+
+    usuarios.push(novoUsuario);
+
+
+    localStorage.setItem("usuarios", JSON.stringify(usuarios));
+
+
+
+    window.location.href = "login.html";
 
 
 });

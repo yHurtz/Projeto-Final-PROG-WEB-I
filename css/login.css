@@ -94,3 +94,9 @@
     color: var(--cor-destaque);
     text-decoration: underline;
 }
+
+
+#message {
+    padding: 10px;
+    color: red;
+}

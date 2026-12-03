@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-br">
 
@@ -32,8 +31,7 @@
             <!-- UL: Cria uma lista não ordenada para organizar os itens do menu -->
             <ul class="navigation">
 
-                <!-- LI: Representa um item da lista. O href="#" é um link provisório -->
-                <li><a href="#">Artigos</a></li>
+
 
                 <!-- Link que leva diretamente para a seção de cursos, identificada pelo id="cursos" -->
                 <li><a href="#cursos" class="link-cursos">Cursos</a></li>
@@ -48,17 +46,12 @@
 
             <!-- Botão para começar a utilizar o site. target="_blank" abre o link em uma nova aba -->
             <!-- rel="noopener noreferrer" adiciona proteção ao abrir uma nova aba -->
-            <a class="button-navbar" href="#" target="_blank" rel="noopener noreferrer">Começar Agora</a>
+
 
             <!-- Agrupa os ícones de pesquisa e acesso à conta do usuário -->
             <div class="icones-navbar">
 
-                <!-- Link com aria-label para fornecer uma descrição acessível do ícone de pesquisa -->
-                <a href="#" aria-label="Pesquisar">
 
-                    <!-- Ícone de lupa da biblioteca Font Awesome -->
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                </a>
 
                 <!-- Link que direciona para a página de login do usuário -->
                 <a href="/pages/login.html" aria-label="Minha conta">
@@ -84,11 +77,10 @@
 
                 <!-- H1: Título principal da página, utilizado para destacar a mensagem mais importante -->
                 <h1>
-                    Aprenda programação.<br>
-
-                    <!-- SPAN: Permite destacar uma parte do título com uma formatação diferente -->
-                    <span>Construa seu futuro.</span>
+                    <span id="texto-digitado"></span><span class="cursor">|</span>
                 </h1>
+
+                <p id="text-second">Construa seu futuro.</p>
 
                 <!-- Parágrafo que apresenta uma breve descrição sobre a proposta do site -->
                 <p class="descricao">
@@ -149,7 +141,7 @@
 
                     <!-- Link que direciona o usuário para a página específica do curso de Python -->
                     <!-- O ícone de seta indica visualmente que existe uma navegação para outra página -->
-                    <a href="pages/python.html" class="link-curso">Conhecer curso
+                    <a href="pages/login.html" class="link-curso">Conhecer curso
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
                 </article>
@@ -178,7 +170,7 @@
                     <p class="nivel">Iniciante · vídeo aulas</p>
 
                     <!-- Link que direciona para a página específica do curso de JavaScript -->
-                    <a href="pages/javascript.html" class="link-curso">Conhecer curso
+                    <a href="pages/login.html" class="link-curso">Conhecer curso
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
                 </article>
@@ -205,42 +197,42 @@
 
                     <!-- Informa o nível de dificuldade e o formato das aulas -->
                     <p class="nivel">Iniciante · vídeo aulas</p>
-                    
+
 
                     <!-- Link que direciona para a página específica do curso de HTML e CSS -->
-                    <a href="pages/html-css.html" class="link-curso">Conhecer curso
+                    <a href="pages/login.html" class="link-curso">Conhecer curso
                         <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </article>
+                    </a>
+                </article>
 
 
-                    <!-- ARTICLE: Quarto cartão de curso, destinado à linguagem Java -->
-                    <article class="card-curso">
+                <!-- ARTICLE: Quarto cartão de curso, destinado à linguagem Java -->
+                <article class="card-curso">
 
-                        <!-- Área do ícone do curso Java -->
-                        <div class="icone-curso java">
+                    <!-- Área do ícone do curso Java -->
+                    <div class="icone-curso java">
 
-                            <!-- Ícone Java disponibilizado pela biblioteca Font Awesome -->
-                            <i class="fa-brands fa-java"></i>
-                        </div>
+                        <!-- Ícone Java disponibilizado pela biblioteca Font Awesome -->
+                        <i class="fa-brands fa-java"></i>
+                    </div>
 
-                        <!-- Nome do curso -->
-                        <h3>Java</h3>
+                    <!-- Nome do curso -->
+                    <h3>Java</h3>
 
-                        <!-- Descrição sobre o conteúdo do curso -->
-                        <p>
-                            Conheça a orientação a objetos e aprenda
-                            a desenvolver aplicações.
-                        </p>
+                    <!-- Descrição sobre o conteúdo do curso -->
+                    <p>
+                        Conheça a orientação a objetos e aprenda
+                        a desenvolver aplicações.
+                    </p>
 
-                        <!-- Informa o nível de dificuldade e o formato das aulas -->
-                        <p class="nivel">Intermediário · vídeo aulas</p>
+                    <!-- Informa o nível de dificuldade e o formato das aulas -->
+                    <p class="nivel">Intermediário · vídeo aulas</p>
 
-                        <!-- Link que direciona para a página específica do curso de Java -->
-                        <a href="pages/java.html" class="link-curso">Conhecer curso
-                            <i class="fa-solid fa-arrow-right"></i>
-                            </a>
-                    </article>
+                    <!-- Link que direciona para a página específica do curso de Java -->
+                    <a href="pages/login.html" class="link-curso">Conhecer curso
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </article>
 
             </div>
 
@@ -254,6 +246,8 @@
         <!-- Parágrafo com os direitos autorais e o nome do projeto -->
         <p>© Curso Para Iniciantes DevAprender</p>
     </footer>
+
+    <script src="js/script.js"></script>
 
 </body>
 

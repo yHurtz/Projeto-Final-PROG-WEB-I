@@ -177,13 +177,24 @@ a {
 .hero h1 {
     font-size: clamp(36px, 5vw, 60px);
     line-height: 1.15;
-    margin-bottom: 25px;
+    margin-bottom: 10px;
 }
 
 /* Destaca palavras dentro do h1 do hero com a cor verde de destaque */
 .hero h1 span {
     color: var(--cor-destaque);
 }
+
+#text-second {
+    color: var(--cor-conteudo);
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 25px;
+
+}
+
+
+#curso-id {}
 
 /* Parágrafo descritivo do hero com largura máxima de leitura */
 .descricao {
@@ -234,7 +245,7 @@ a {
 }
 
 /* Estiliza o último parágrafo filho direto de .titulo-secao */
-.titulo-secao > p:last-child {
+.titulo-secao>p:last-child {
     color: var(--cor-fundo2);
     line-height: 1.6;
 }
@@ -309,7 +320,7 @@ a {
 }
 
 /* Parágrafos filhos diretos de .card-curso que não tenham a classe .nivel */
-.card-curso > p:not(.nivel) {
+.card-curso>p:not(.nivel) {
     color: var(--cor-fundo2);
     line-height: 1.7;
     margin-bottom: 20px;
@@ -343,6 +354,19 @@ footer {
     color: var(--cor-texto);
     text-align: center;
     padding: 25px;
+}
+
+
+/* CURSOR DO EFEITO DE DIGITAÇÃO */
+
+.cursor {
+    animation: piscar 0.7s infinite;
+}
+
+@keyframes piscar {
+    50% {
+        opacity: 0;
+    }
 }
 
 

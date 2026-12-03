@@ -1,38 +1,62 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 
 <head>
+    <!-- Define o conjunto de caracteres, permitindo a utilização de acentos e caracteres especiais -->
     <meta charset="UTF-8">
+
+    <!-- Permite que a página se adapte a diferentes tamanhos de tela, como celulares, tablets e computadores -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- Define o título que será exibido na aba do navegador -->
     <title>Curso de Python | DevAprender</title>
 
+    <!-- Importa o CSS principal do site. O ../ significa que o navegador deve voltar uma pasta para localizar o arquivo -->
     <link rel="stylesheet" href="../css/styles.css">
+
+    <!-- Importa o CSS específico das páginas de cursos, permitindo personalizar sua aparência -->
     <link rel="stylesheet" href="../css/cursos.css">
 </head>
 
 <body>
 
+    <!-- HEADER: Define o cabeçalho da página, onde ficam o logotipo e o menu de navegação -->
     <header class="navbar">
 
+        <!-- Exibe o nome do site. A tag span permite destacar a palavra "Dev" com uma estilização diferente -->
         <h3 class="logo"><span>Dev</span>Aprender</h3>
 
+        <!-- NAV: Define a área de navegação da página -->
         <nav>
+
+            <!-- UL: Cria uma lista não ordenada para organizar os links do menu -->
             <ul class="navigation">
+
+                <!-- LI: Representa um item da lista. Este link retorna à página inicial do site -->
                 <li><a href="../index.html">Início</a></li>
+
+                <!-- Direciona o usuário para a seção de cursos da página inicial -->
+                <!-- O #cursos indica que o destino é o elemento que possui id="cursos" -->
                 <li><a href="../index.html#cursos">Cursos</a></li>
+
+                <!-- Link provisório para a área de artigos -->
                 <li><a href="#">Artigos</a></li>
             </ul>
         </nav>
 
     </header>
 
+    <!-- MAIN: Agrupa o conteúdo principal da página do curso -->
     <main>
 
+        <!-- SECTION: Seção responsável pela apresentação inicial do curso -->
         <section class="apresentacao-curso">
 
+            <!-- H1: Título principal da página, identificando o curso apresentado -->
             <h1>Python</h1>
 
+            <!-- Parágrafo que apresenta uma breve descrição sobre o conteúdo do curso -->
             <p>
                 Aprenda os fundamentos da programação
                 utilizando a linguagem Python.
@@ -40,41 +64,61 @@
 
         </section>
 
+        <!-- SECTION: Seção responsável por apresentar os módulos e as aulas disponíveis -->
         <section class="conteudo-curso">
 
+            <!-- H2: Título secundário que identifica a área de conteúdo do curso -->
             <h2>Conteúdo do curso</h2>
 
+            <!-- DETAILS: Cria um elemento expansível que permite mostrar ou esconder o conteúdo de um módulo -->
+            <!-- A classe modulo permite personalizar sua aparência através do CSS -->
             <details class="modulo">
 
+                <!-- SUMMARY: Define o título clicável do módulo. Ao clicar, o usuário abre ou fecha o conteúdo -->
                 <summary>
                     <h3>Mini Curso - Introdução ao Python</h3>
                 </summary>
 
+                <!-- DIV: Agrupa todas as aulas pertencentes a este módulo -->
                 <div class="aulas-modulo">
 
+                    <!-- DETAILS: Cria uma área expansível para a primeira aula -->
                     <details class="aula">
 
+                        <!-- SUMMARY: Apresenta o título da aula e permite abrir ou fechar seu conteúdo -->
                         <summary>
                             Introdução à linguagem Python
                         </summary>
 
+                        <!-- DIV: Área destinada à exibição do vídeo da aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora um vídeo externo do YouTube diretamente dentro da página -->
                             <iframe
                                 src="https://www.youtube.com/embed/DXmCU7v9glM"
+
+                                <!-- Define o título do vídeo para melhorar a acessibilidade -->
                                 title="Introdução ao Python"
+
+                                <!-- Permite que o vídeo seja exibido em tela cheia -->
                                 allowfullscreen>
                             </iframe>
                         </div>
 
                     </details>
 
+                    <!-- DETAILS: Segunda aula do módulo, também organizada em formato expansível -->
                     <details class="aula">
 
+                        <!-- SUMMARY: Título clicável da segunda aula -->
                         <summary>
                             Aula 01 — Variáveis e Operações
                         </summary>
 
+                        <!-- DIV: Agrupa o vídeo correspondente à segunda aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora o vídeo da aula 01 diretamente do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/BXzKS1heLNU"
                                 title="Aula 01 - Variáveis e Operações"
@@ -84,13 +128,18 @@
 
                     </details>
 
+                    <!-- DETAILS: Terceira aula do módulo -->
                     <details class="aula">
 
+                        <!-- SUMMARY: Título clicável da terceira aula -->
                         <summary>
                             Aula 02 — Textos, Strings e Exercícios
                         </summary>
 
+                        <!-- DIV: Área que contém o vídeo da aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora o vídeo da aula 02 através do endereço de incorporação do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/F6A5uGTZIhM"
                                 title="Aula 02 - Textos, Strings e Exercícios"
@@ -100,13 +149,18 @@
 
                     </details>
 
+                    <!-- DETAILS: Quarta aula do módulo -->
                     <details class="aula">
 
+                        <!-- SUMMARY: Título clicável da quarta aula -->
                         <summary>
                             Aula 03 — Inputs e Listas
                         </summary>
 
+                        <!-- DIV: Agrupa o vídeo da aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Exibe o vídeo da aula 03 hospedado no YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/CXwdRyCxM-g"
                                 title="Aula 03 - Inputs e Listas"
@@ -116,13 +170,18 @@
 
                     </details>
 
+                    <!-- DETAILS: Quinta aula do módulo -->
                     <details class="aula">
 
+                        <!-- SUMMARY: Título clicável da quinta aula -->
                         <summary>
                             Aula 04 - If, Condicionais e Comparações
                         </summary>
 
+                        <!-- DIV: Área destinada ao vídeo da aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora o vídeo sobre estruturas condicionais e comparações -->
                             <iframe
                                 src="https://www.youtube.com/embed/t72JckahXfk"
                                 title="Aula 04 - If, Condicionais e Comparações"
@@ -132,13 +191,18 @@
 
                     </details>
 
+                    <!-- DETAILS: Sexta aula do módulo -->
                     <details class="aula">
 
+                        <!-- SUMMARY: Título clicável da sexta aula -->
                         <summary>
                             Aula 05 - Dicionários
                         </summary>
 
+                        <!-- DIV: Agrupa o vídeo correspondente à aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Exibe o vídeo sobre dicionários na linguagem Python -->
                             <iframe
                                 src="https://www.youtube.com/embed/K8K5EBaxddU"
                                 title="Aula 05 - Dicionários"
@@ -148,13 +212,18 @@
 
                     </details>
 
+                    <!-- DETAILS: Sétima aula do módulo -->
                     <details class="aula">
 
+                        <!-- SUMMARY: Título clicável da sétima aula -->
                         <summary>
                             Aula 06 - For e estruturas de repetição
                         </summary>
 
+                        <!-- DIV: Área que contém o vídeo da aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora o vídeo sobre laços de repetição e estrutura for -->
                             <iframe
                                 src="https://www.youtube.com/embed/bdt5N8LaGBg"
                                 title="Aula 06 - For e estruturas de repetição"
@@ -164,13 +233,18 @@
 
                     </details>
 
+                    <!-- DETAILS: Oitava aula do módulo -->
                     <details class="aula">
 
+                        <!-- SUMMARY: Título clicável da oitava aula -->
                         <summary>
                             Aula 07 - Funções e Parâmetros
                         </summary>
 
+                        <!-- DIV: Agrupa o vídeo correspondente à aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Exibe o vídeo sobre funções e parâmetros em Python -->
                             <iframe
                                 src="https://www.youtube.com/embed/9DVDs2wle5o"
                                 title="Aula 07 - Funções e Parâmetros"
@@ -180,13 +254,18 @@
 
                     </details>
 
+                    <!-- DETAILS: Nona aula do módulo -->
                     <details class="aula">
 
+                        <!-- SUMMARY: Título clicável da nona aula -->
                         <summary>
                             Aula 08 - Tuplas e Funções de Múltiplas respostas
                         </summary>
 
+                        <!-- DIV: Área destinada à exibição do vídeo -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora o vídeo sobre tuplas e retorno de múltiplos valores -->
                             <iframe
                                 src="https://www.youtube.com/embed/IbAqilmWKYw"
                                 title="Aula 08 - Tuplas e Funções de Múltiplas respostas"
@@ -196,13 +275,18 @@
 
                     </details>
 
+                    <!-- DETAILS: Décima aula do módulo -->
                     <details class="aula">
 
+                        <!-- SUMMARY: Título clicável da décima aula -->
                         <summary>
                             Aula 09 - Módulos, Bibliotecas e Minicursos Gratuitos
                         </summary>
 
+                        <!-- DIV: Agrupa o vídeo da última aula do módulo -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Exibe o vídeo sobre módulos, bibliotecas e minicursos -->
                             <iframe
                                 src="https://www.youtube.com/embed/eSTIP37zgx0"
                                 title="Aula 09 - Módulos, Bibliotecas e Minicursos Gratuitos"
@@ -220,7 +304,10 @@
 
     </main>
 
+    <!-- FOOTER: Define o rodapé da página -->
     <footer>
+
+        <!-- Exibe o texto de direitos autorais e o nome do projeto -->
         <p>© Curso Para Iniciantes DevAprender</p>
     </footer>
 

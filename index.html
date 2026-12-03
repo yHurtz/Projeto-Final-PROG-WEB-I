@@ -1,155 +1,242 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 
 <head>
+    <!-- Define o conjunto de caracteres para aceitar acentos e caracteres especiais -->
     <meta charset="UTF-8">
+
+    <!-- Faz o site se adaptar corretamente a diferentes tamanhos de tela, como celulares e computadores -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Define o título que aparece na aba do navegador -->
     <title>Document</title>
+
+    <!-- Conecta o arquivo CSS externo responsável pela aparência e estilização do site -->
     <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Importa a biblioteca Font Awesome, utilizada para adicionar ícones ao site -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
+    <!-- HEADER: Cabeçalho principal do site, onde ficam o logotipo, o menu e os botões de navegação -->
     <header class="navbar">
+
+        <!-- Nome da marca do site. A tag span permite destacar apenas a palavra "Dev" com uma estilização diferente -->
         <h3 class="logo"><span>Dev</span>Aprender</h3>
+
+        <!-- NAV: Área destinada aos links de navegação do site -->
         <nav>
+
+            <!-- UL: Cria uma lista não ordenada para organizar os itens do menu -->
             <ul class="navigation">
+
+                <!-- LI: Representa um item da lista. O href="#" é um link provisório -->
                 <li><a href="#">Artigos</a></li>
+
+                <!-- Link que leva diretamente para a seção de cursos, identificada pelo id="cursos" -->
                 <li><a href="#cursos" class="link-cursos">Cursos</a></li>
+
+                <!-- Link que direciona o usuário para outra página HTML dentro da pasta pages -->
                 <li><a href="pages/conhecermais.html">Conhecer Mais</a></li>
             </ul>
         </nav>
 
+        <!-- DIV: Agrupa os botões e ícones que ficam na parte direita do cabeçalho -->
         <div class=acoes-navbar>
 
+            <!-- Botão para começar a utilizar o site. target="_blank" abre o link em uma nova aba -->
+            <!-- rel="noopener noreferrer" adiciona proteção ao abrir uma nova aba -->
             <a class="button-navbar" href="#" target="_blank" rel="noopener noreferrer">Começar Agora</a>
 
+            <!-- Agrupa os ícones de pesquisa e acesso à conta do usuário -->
             <div class="icones-navbar">
 
+                <!-- Link com aria-label para fornecer uma descrição acessível do ícone de pesquisa -->
                 <a href="#" aria-label="Pesquisar">
+
+                    <!-- Ícone de lupa da biblioteca Font Awesome -->
                     <i class="fa-solid fa-magnifying-glass"></i>
                 </a>
 
+                <!-- Link que direciona para a página de login do usuário -->
                 <a href="/pages/login.html" aria-label="Minha conta">
+
+                    <!-- Ícone de usuário da biblioteca Font Awesome -->
                     <i class="fa-regular fa-user"></i>
                 </a>
             </div>
         </div>
     </header>
 
+    <!-- MAIN: Contém o conteúdo principal da página -->
     <main>
 
-        <!-- Apresentação principal -->
+        <!-- SECTION: Seção principal de apresentação do site, também conhecida como Hero -->
         <section class="hero" id="inicio">
 
+            <!-- DIV: Agrupa os textos e o botão da apresentação principal -->
             <div class="hero-conteudo">
+
+                <!-- Texto menor utilizado como subtítulo de destaque -->
                 <p class="subtitulo">SUA JORNADA COMEÇA AQUI</p>
 
+                <!-- H1: Título principal da página, utilizado para destacar a mensagem mais importante -->
                 <h1>
                     Aprenda programação.<br>
+
+                    <!-- SPAN: Permite destacar uma parte do título com uma formatação diferente -->
                     <span>Construa seu futuro.</span>
                 </h1>
 
+                <!-- Parágrafo que apresenta uma breve descrição sobre a proposta do site -->
                 <p class="descricao">
                     Explore linguagens de programação, desenvolva
                     novas habilidades e transforme suas ideias
                     em projetos reais.
                 </p>
 
+                <!-- Botão que direciona o usuário para a seção de cursos através do id="cursos" -->
                 <a href="#cursos" class="button-hero">
                     Explorar cursos
                 </a>
             </div>
-
         </section>
 
 
-        <!-- Seção de cursos -->
+        <!-- SECTION: Área responsável por apresentar os cursos disponíveis no site -->
+        <!-- O id="cursos" permite que outros links direcionem o usuário diretamente para esta seção -->
         <section class="secao-cursos" id="cursos">
 
+            <!-- DIV: Agrupa o título, o subtítulo e a descrição da seção de cursos -->
             <div class="titulo-secao">
+
+                <!-- Subtítulo que apresenta a proposta da seção -->
                 <p class="subtitulo">ENCONTRE SEU CAMINHO</p>
+
+                <!-- H2: Título secundário que identifica a seção de cursos -->
                 <h2>Explore nossos cursos</h2>
+
+                <!-- Pequena descrição que orienta o usuário a escolher uma tecnologia -->
                 <p>Escolha uma tecnologia e comece a aprender.</p>
             </div>
 
+            <!-- DIV: Agrupa todos os cartões de cursos, facilitando sua organização através do CSS -->
             <div class="lista-cursos">
 
+                <!-- ARTICLE: Primeiro cartão de curso, destinado à linguagem Python -->
                 <article class="card-curso">
+
+                    <!-- DIV: Área destinada ao ícone do curso. A classe python permite personalizar sua aparência -->
                     <div class="icone-curso python">
+
+                        <!-- Ícone oficial do Python disponibilizado pela biblioteca Font Awesome -->
                         <i class="fa-brands fa-python"></i>
                     </div>
 
+                    <!-- Nome do curso -->
                     <h3>Python</h3>
 
+                    <!-- Descrição sobre o conteúdo que será aprendido no curso -->
                     <p>
                         Aprenda lógica de programação e desenvolva
                         seus primeiros programas.
                     </p>
 
+                    <!-- Informa o nível de dificuldade e o formato das aulas -->
                     <p class="nivel">Iniciante · vídeo aulas</p>
 
+                    <!-- Link que direciona o usuário para a página específica do curso de Python -->
+                    <!-- O ícone de seta indica visualmente que existe uma navegação para outra página -->
                     <a href="pages/python.html" class="link-curso">Conhecer curso
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
                 </article>
 
 
+                <!-- ARTICLE: Segundo cartão de curso, destinado à linguagem JavaScript -->
                 <article class="card-curso">
+
+                    <!-- Área do ícone do curso JavaScript -->
                     <div class="icone-curso javascript">
+
+                        <!-- Ícone do JavaScript disponibilizado pela biblioteca Font Awesome -->
                         <i class="fa-brands fa-js"></i>
                     </div>
 
+                    <!-- Nome do curso -->
                     <h3>JavaScript</h3>
 
+                    <!-- Descrição sobre o que o aluno poderá aprender no curso -->
                     <p>
                         Crie páginas interativas e aprenda a
                         desenvolver funcionalidades para a web.
                     </p>
 
+                    <!-- Informa o nível de dificuldade e o formato das aulas -->
                     <p class="nivel">Iniciante · vídeo aulas</p>
 
+                    <!-- Link que direciona para a página específica do curso de JavaScript -->
                     <a href="pages/javascript.html" class="link-curso">Conhecer curso
                         <i class="fa-solid fa-arrow-right"></i>
                     </a>
                 </article>
 
 
+                <!-- ARTICLE: Terceiro cartão de curso, destinado a HTML e CSS -->
                 <article class="card-curso">
+
+                    <!-- Área do ícone do curso HTML e CSS -->
                     <div class="icone-curso html">
+
+                        <!-- Ícone HTML5 disponibilizado pela biblioteca Font Awesome -->
                         <i class="fa-brands fa-html5"></i>
                     </div>
 
+                    <!-- Nome do curso -->
                     <h3>HTML e CSS</h3>
 
+                    <!-- Descrição sobre o conteúdo do curso -->
                     <p>
                         Aprenda a estruturar e estilizar páginas
                         para criar seus próprios sites.
                     </p>
 
+                    <!-- Informa o nível de dificuldade e o formato das aulas -->
                     <p class="nivel">Iniciante · vídeo aulas</p>
                     
 
+                    <!-- Link que direciona para a página específica do curso de HTML e CSS -->
                     <a href="pages/html-css.html" class="link-curso">Conhecer curso
                         <i class="fa-solid fa-arrow-right"></i>
                         </a>
                     </article>
 
 
+                    <!-- ARTICLE: Quarto cartão de curso, destinado à linguagem Java -->
                     <article class="card-curso">
+
+                        <!-- Área do ícone do curso Java -->
                         <div class="icone-curso java">
+
+                            <!-- Ícone Java disponibilizado pela biblioteca Font Awesome -->
                             <i class="fa-brands fa-java"></i>
                         </div>
 
+                        <!-- Nome do curso -->
                         <h3>Java</h3>
 
+                        <!-- Descrição sobre o conteúdo do curso -->
                         <p>
                             Conheça a orientação a objetos e aprenda
                             a desenvolver aplicações.
                         </p>
 
+                        <!-- Informa o nível de dificuldade e o formato das aulas -->
                         <p class="nivel">Intermediário · vídeo aulas</p>
 
+                        <!-- Link que direciona para a página específica do curso de Java -->
                         <a href="pages/java.html" class="link-curso">Conhecer curso
                             <i class="fa-solid fa-arrow-right"></i>
                             </a>
@@ -161,7 +248,10 @@
 
     </main>
 
+    <!-- FOOTER: Rodapé do site, utilizado para apresentar informações finais -->
     <footer>
+
+        <!-- Parágrafo com os direitos autorais e o nome do projeto -->
         <p>© Curso Para Iniciantes DevAprender</p>
     </footer>
 

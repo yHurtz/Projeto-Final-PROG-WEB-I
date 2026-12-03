@@ -1,38 +1,64 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 
 <head>
+    <!-- Define o idioma principal da página como português do Brasil -->
+    <!-- Define o conjunto de caracteres, permitindo utilizar acentos e caracteres especiais -->
     <meta charset="UTF-8">
+
+    <!-- Permite que a página se adapte automaticamente a diferentes tamanhos de tela -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- Define o título que aparece na aba do navegador -->
     <title>Curso de JavaScript | DevAprender</title>
 
+    <!-- Importa o arquivo CSS principal, responsável pela estilização geral do site -->
+    <!-- O ../ significa que o navegador deve voltar uma pasta para localizar o diretório css -->
     <link rel="stylesheet" href="../css/styles.css">
+
+    <!-- Importa o CSS específico das páginas de cursos -->
     <link rel="stylesheet" href="../css/cursos.css">
 </head>
 
 <body>
 
+    <!-- HEADER: Define o cabeçalho da página, contendo o logotipo e o menu de navegação -->
     <header class="navbar">
 
+        <!-- Exibe o nome do site. A tag span permite destacar a palavra Dev com uma formatação diferente -->
         <h3 class="logo"><span>Dev</span>Aprender</h3>
 
+        <!-- NAV: Define a área de navegação da página -->
         <nav>
+
+            <!-- UL: Cria uma lista não ordenada para organizar os links do menu -->
             <ul class="navigation">
+
+                <!-- LI: Representa um item da lista. Este link retorna para a página inicial -->
                 <li><a href="../index.html">Início</a></li>
+
+                <!-- Direciona o usuário para a seção de cursos da página inicial -->
+                <!-- O #cursos indica o elemento que possui id="cursos" -->
                 <li><a href="../index.html#cursos">Cursos</a></li>
+
+                <!-- Link provisório para a seção de artigos -->
                 <li><a href="#">Artigos</a></li>
             </ul>
         </nav>
 
     </header>
 
+    <!-- MAIN: Agrupa o conteúdo principal da página do curso -->
     <main>
 
+        <!-- SECTION: Seção responsável pela apresentação inicial do curso -->
         <section class="apresentacao-curso">
 
+            <!-- H1: Define o título principal da página, identificando o curso -->
             <h1>JavaScript</h1>
 
+            <!-- P: Apresenta uma breve descrição sobre o objetivo do curso -->
             <p>
                 Aprenda os fundamentos e a prática da programação
                 web utilizando a linguagem JavaScript.
@@ -40,21 +66,37 @@
 
         </section>
 
+        <!-- SECTION: Área responsável por apresentar os módulos e as aulas disponíveis no curso -->
         <section class="conteudo-curso">
 
+            <!-- H2: Título secundário que identifica a seção de conteúdos -->
             <h2>Conteúdo do curso</h2>
 
+            <!-- DETAILS: Cria um elemento expansível que permite abrir ou fechar o conteúdo de um módulo -->
+            <!-- A classe modulo permite aplicar estilos específicos através do CSS -->
             <details class="modulo">
 
+                <!-- SUMMARY: Define o título clicável que permite expandir ou recolher o módulo -->
                 <summary>
                     <h3>Módulo 01 - Fundamentos e Lógica em JavaScript</h3>
                 </summary>
 
+                <!-- DIV: Agrupa todas as aulas pertencentes ao primeiro módulo -->
                 <div class="aulas-modulo">
 
+                    <!-- DETAILS: Cria uma área expansível para a primeira aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Exibe o título da primeira aula e permite abrir ou fechar seu conteúdo -->
                         <summary>Aula 01 - JS Interno e Externo</summary>
+
+                        <!-- DIV: Área destinada à exibição do vídeo da aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora um vídeo hospedado no YouTube diretamente dentro da página -->
+                            <!-- O atributo src contém o endereço de incorporação do vídeo -->
+                            <!-- O title descreve o vídeo para melhorar a acessibilidade -->
+                            <!-- allowfullscreen permite assistir ao vídeo em tela cheia -->
                             <iframe
                                 src="https://www.youtube.com/embed/vEwPnjqWQ-g"
                                 title="Aula 01 - JS Interno e Externo"
@@ -63,9 +105,16 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a segunda aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da segunda aula -->
                         <summary>Aula 02 - Tipos de Saída</summary>
+
+                        <!-- DIV: Agrupa o vídeo correspondente à segunda aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora o vídeo da aula 02 diretamente do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/sXjEvPbC9B8"
                                 title="Aula 02 - Tipos de Saída"
@@ -74,9 +123,16 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a terceira aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da terceira aula -->
                         <summary>Aula 03 - Declarações</summary>
+
+                        <!-- DIV: Área destinada à exibição do vídeo -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Exibe o vídeo da aula sobre declarações em JavaScript -->
                             <iframe
                                 src="https://www.youtube.com/embed/3jWrQZrZ_x4"
                                 title="Aula 03 - Declarações"
@@ -85,9 +141,16 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a quarta aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da quarta aula -->
                         <summary>Aula 04 - Sintaxe</summary>
+
+                        <!-- DIV: Agrupa o vídeo correspondente à aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora o vídeo sobre a sintaxe da linguagem JavaScript -->
                             <iframe
                                 src="https://www.youtube.com/embed/_sxrSwQGLCM"
                                 title="Aula 04 - Sintaxe"
@@ -96,9 +159,16 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a quinta aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da quinta aula -->
                         <summary>Aula 05 - Comentários</summary>
+
+                        <!-- DIV: Área destinada à exibição do vídeo -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Exibe o vídeo sobre como utilizar comentários em JavaScript -->
                             <iframe
                                 src="https://www.youtube.com/embed/96x7RNGRoEQ"
                                 title="Aula 05 - Comentários"
@@ -107,9 +177,16 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a sexta aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da sexta aula -->
                         <summary>Aula 06 - Var Let Const</summary>
+
+                        <!-- DIV: Agrupa o vídeo da aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora o vídeo sobre as formas de declarar variáveis em JavaScript -->
                             <iframe
                                 src="https://www.youtube.com/embed/SpLTLZmrcjo"
                                 title="Aula 06 - Var Let Const"
@@ -118,9 +195,16 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a sétima aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da sétima aula -->
                         <summary>Aula 07 - Operadores</summary>
+
+                        <!-- DIV: Área destinada ao vídeo da aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Exibe o vídeo sobre operadores utilizados na linguagem JavaScript -->
                             <iframe
                                 src="https://www.youtube.com/embed/XZ9dxllMm6U"
                                 title="Aula 07 - Operadores"
@@ -129,9 +213,16 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a oitava aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da oitava aula -->
                         <summary>Aula 08 - Funções</summary>
+
+                        <!-- DIV: Agrupa o vídeo correspondente à aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora o vídeo sobre a criação e utilização de funções em JavaScript -->
                             <iframe
                                 src="https://www.youtube.com/embed/JU9OWIncbdw"
                                 title="Aula 08 - Funções"
@@ -140,9 +231,16 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a nona aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da nona aula -->
                         <summary>Aula 09 - Objetos</summary>
+
+                        <!-- DIV: Área que contém o vídeo da aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Exibe o vídeo sobre objetos na linguagem JavaScript -->
                             <iframe
                                 src="https://www.youtube.com/embed/OJc8XYbbwS0"
                                 title="Aula 09 - Objetos"
@@ -151,9 +249,17 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a décima aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da décima aula -->
                         <summary>Aula 10 - Eventos</summary>
+
+                        <!-- DIV: Agrupa o vídeo correspondente à décima aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora o vídeo sobre eventos em JavaScript -->
+                            <!-- Eventos permitem executar determinadas ações em resposta a interações do usuário -->
                             <iframe
                                 src="https://www.youtube.com/embed/rwJ2bwsjGhQ"
                                 title="Aula 10 - Eventos"
@@ -166,17 +272,27 @@
 
             </details>
 
+            <!-- DETAILS: Inicia o segundo módulo do curso, que também pode ser expandido ou recolhido -->
             <details class="modulo">
 
+                <!-- SUMMARY: Define o título clicável do segundo módulo -->
                 <summary>
                     <h3>Módulo 02 - Estruturas, Assincronismo e Projeto Prático</h3>
                 </summary>
 
+                <!-- DIV: Agrupa todas as aulas pertencentes ao segundo módulo -->
                 <div class="aulas-modulo">
 
+                    <!-- DETAILS: Cria uma área expansível para a décima primeira aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da décima primeira aula -->
                         <summary>Aula 11 - Array e Matrizes</summary>
+
+                        <!-- DIV: Área destinada à exibição do vídeo -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora o vídeo sobre arrays e matrizes em JavaScript -->
                             <iframe
                                 src="https://www.youtube.com/embed/HNf8AhMa4f0"
                                 title="Aula 11 - Array e Matrizes"
@@ -185,9 +301,16 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a décima segunda aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da décima segunda aula -->
                         <summary>Aula 12 - Métodos Para Arrays e Matrizes</summary>
+
+                        <!-- DIV: Agrupa o vídeo da aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Exibe o vídeo sobre métodos utilizados para manipular arrays e matrizes -->
                             <iframe
                                 src="https://www.youtube.com/embed/a3UiOMuGCEk"
                                 title="Aula 12 - Métodos Para Arrays e Matrizes"
@@ -196,9 +319,16 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a décima terceira aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da décima terceira aula -->
                         <summary>Aula 13 - If e Else</summary>
+
+                        <!-- DIV: Área destinada à exibição do vídeo -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora o vídeo sobre estruturas condicionais if e else -->
                             <iframe
                                 src="https://www.youtube.com/embed/EXwG_cjgxaI"
                                 title="Aula 13 - If e Else"
@@ -207,9 +337,16 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a décima quarta aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da décima quarta aula -->
                         <summary>Aula 14 - Switch</summary>
+
+                        <!-- DIV: Agrupa o vídeo correspondente à aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Exibe o vídeo sobre a estrutura condicional switch -->
                             <iframe
                                 src="https://www.youtube.com/embed/aqePaqERxxU"
                                 title="Aula 14 - Switch"
@@ -218,9 +355,16 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a décima quinta aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da décima quinta aula -->
                         <summary>Aula 15 - Laço de Repetição For</summary>
+
+                        <!-- DIV: Área destinada ao vídeo da aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora o vídeo sobre estruturas de repetição utilizando for -->
                             <iframe
                                 src="https://www.youtube.com/embed/z7tqtp15wgk"
                                 title="Aula 15 - Laço de Repetição For"
@@ -229,9 +373,17 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a décima sexta aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da décima sexta aula -->
                         <summary>Aula 16 - SeTimeout e SetInterval</summary>
+
+                        <!-- DIV: Agrupa o vídeo correspondente à aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Exibe o vídeo sobre setTimeout e setInterval -->
+                            <!-- Esses recursos permitem executar ações após determinado tempo ou em intervalos definidos -->
                             <iframe
                                 src="https://www.youtube.com/embed/UbGJhnXv8Po"
                                 title="Aula 16 - SeTimeout e SetInterval"
@@ -240,9 +392,16 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a décima sétima aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da décima sétima aula -->
                         <summary>Aula 17 - Classes</summary>
+
+                        <!-- DIV: Área destinada à exibição do vídeo -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora o vídeo sobre classes em JavaScript -->
                             <iframe
                                 src="https://www.youtube.com/embed/6CVCLVPPqis"
                                 title="Aula 17 - Classes"
@@ -251,9 +410,16 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a décima oitava aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da décima oitava aula -->
                         <summary>Aula 18 - Manipulação de Datas</summary>
+
+                        <!-- DIV: Agrupa o vídeo da aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Exibe o vídeo sobre manipulação e utilização de datas em JavaScript -->
                             <iframe
                                 src="https://www.youtube.com/embed/TBXr9wJsXVM"
                                 title="Aula 18 - Manipulação de Datas"
@@ -262,9 +428,16 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a décima nona aula -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da décima nona aula -->
                         <summary>Aula 19 - JSON</summary>
+
+                        <!-- DIV: Área destinada à exibição do vídeo -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora o vídeo sobre JSON, formato utilizado para armazenar e trocar dados -->
                             <iframe
                                 src="https://www.youtube.com/embed/zjfA_C08XmA"
                                 title="Aula 19 - JSON"
@@ -273,9 +446,16 @@
                         </div>
                     </details>
 
+                    <!-- DETAILS: Cria uma área expansível para a vigésima e última aula do curso -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Título clicável da vigésima aula -->
                         <summary>Aula 20 - Projeto Lista de Tarefas</summary>
+
+                        <!-- DIV: Agrupa o vídeo referente ao projeto prático -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Incorpora o vídeo que apresenta o desenvolvimento de uma lista de tarefas -->
                             <iframe
                                 src="https://www.youtube.com/embed/sBTECRJuNZ0"
                                 title="Aula 20 - Projeto Lista de Tarefas"
@@ -292,7 +472,10 @@
 
     </main>
 
+    <!-- FOOTER: Define o rodapé da página, localizado após o conteúdo principal -->
     <footer>
+
+        <!-- Exibe a informação de direitos autorais e o nome do projeto -->
         <p>© Curso Para Iniciantes DevAprender</p>
     </footer>
 

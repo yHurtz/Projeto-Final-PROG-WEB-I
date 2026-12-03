@@ -1,8 +1,9 @@
-
+/* Importa a fonte "Roboto" (pesos de 100 a 900, normal e itálico) do Google Fonts */
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 /* VARIÁVEIS GLOBAIS */
 
+/* Define propriedades customizadas (variáveis CSS) no escopo raiz do documento */
 :root {
     /* Cores principais */
     --cor-fundo: #171F1B;
@@ -39,6 +40,7 @@
 
 /* CONFIGURAÇÕES GERAIS */
 
+/* Regra com seletor "-" (mantida exatamente como no original) para resetar espaçamentos, box-sizing e fonte */
 * {
     padding: 0;
     margin: 0;
@@ -49,6 +51,7 @@
 
 /* CABEÇALHO */
 
+/* Estiliza a barra de navegação superior usando Flexbox */
 .navbar {
     padding: 18px 0;
     display: flex;
@@ -58,32 +61,39 @@
     background-color: var(--cor-fundo);
 }
 
+/* Estilo base do logotipo: letras maiúsculas e peso leve */
 .logo {
     text-transform: uppercase;
     font-weight: 300;
 }
 
+/* Destaca o trecho dentro de .logo com peso de fonte extra-negrito */
 .logo span {
     font-weight: 800;
 }
 
+/* Organiza os itens do menu de navegação em linha com Flexbox */
 .navigation {
     display: flex;
 }
 
+/* Espaçamento horizontal entre itens da lista de navegação e remoção de marcadores */
 .navigation li {
     padding: 0 15px;
     list-style: none;
 }
 
+/* Transição suave de cor ao passar o mouse nos links de navegação */
 .navigation a {
     transition: color 0.5s;
 }
 
+/* Muda a cor do link de navegação para a cor de destaque no hover */
 .navigation a:hover {
     color: var(--cor-destaque);
 }
 
+/* Contêiner de ações à direita na navbar, impedindo encolhimento indesejado (flex-shrink: 0) */
 .acoes-navbar {
     display: flex;
     align-items: center;
@@ -91,12 +101,14 @@
     flex-shrink: 0;
 }
 
+/* Grupo de ícones na navbar alinhados horizontalmente com espaçamento */
 .icones-navbar {
     display: flex;
     align-items: center;
     gap: 25px;
 }
 
+/* Estilo dos links que envolvem os ícones na navbar */
 .icones-navbar a {
     color: var(--cor-texto);
     font-size: 25px;
@@ -104,10 +116,12 @@
     transition: color 0.3s;
 }
 
+/* Destaque de cor ao passar o mouse sobre os ícones da navbar */
 .icones-navbar a:hover {
     color: var(--cor-destaque);
 }
 
+/* Estilo padrão para links <a>: sem sublinhado e cor clara */
 a {
     text-decoration: none;
     color: var(--cor-texto);
@@ -116,6 +130,7 @@ a {
 
 /* BOTÃO DO CABEÇALHO */
 
+/* Estiliza o botão de destaque na barra superior com borda arredondada e sombra */
 .button-navbar {
     border: 1px solid var(--cor-destaque);
     padding: 10px 15px;
@@ -128,6 +143,7 @@ a {
     transition: 0.5s;
 }
 
+/* Inverte cores de fundo e texto/borda ao passar o mouse sobre o botão da navbar */
 .button-navbar:hover {
     background-color: var(--cor-fundo);
     color: var(--cor-destaque);
@@ -136,16 +152,19 @@ a {
 
 /* APRESENTAÇÃO PRINCIPAL */
 
+/* Seção hero com fundo escuro, texto claro e espaçamento interno amplo */
 .hero {
     background-color: var(--cor-fundo);
     color: var(--cor-texto);
     padding: 100px 8%;
 }
 
+/* Limita a largura máxima do conteúdo textual dentro do hero */
 .hero-conteudo {
     max-width: 800px;
 }
 
+/* Subtítulo em caixa alta (via HTML/estilo), negrito e com espaçamento entre letras */
 .subtitulo {
     color: var(--cor-destaque-escuro);
     font-size: 13px;
@@ -154,16 +173,19 @@ a {
     margin-bottom: 20px;
 }
 
+/* Título principal do hero com tamanho fluido via clamp() */
 .hero h1 {
     font-size: clamp(36px, 5vw, 60px);
     line-height: 1.15;
     margin-bottom: 25px;
 }
 
+/* Destaca palavras dentro do h1 do hero com a cor verde de destaque */
 .hero h1 span {
     color: var(--cor-destaque);
 }
 
+/* Parágrafo descritivo do hero com largura máxima de leitura */
 .descricao {
     color: var(--cor-texto2);
     font-size: 18px;
@@ -172,6 +194,7 @@ a {
     margin-bottom: 30px;
 }
 
+/* Botão principal de ação na seção hero */
 .button-hero {
     display: inline-block;
     background-color: var(--cor-destaque);
@@ -182,6 +205,7 @@ a {
     transition: 0.3s;
 }
 
+/* Efeito hover no botão hero: fundo branco e leve elevação vertical */
 .button-hero:hover {
     background-color: var(--cor-texto);
     transform: translateY(-3px);
@@ -190,22 +214,26 @@ a {
 
 /* SEÇÃO DE CURSOS */
 
+/* Seção de cursos com fundo claro e texto escuro */
 .secao-cursos {
     padding: 80px 8%;
     background-color: var(--cor-conteudo);
     color: var(--cor-fundo);
 }
 
+/* Centraliza o cabeçalho da seção e adiciona margem inferior */
 .titulo-secao {
     text-align: center;
     margin-bottom: 45px;
 }
 
+/* Tamanho e espaçamento inferior do título da seção */
 .titulo-secao h2 {
     font-size: 36px;
     margin-bottom: 15px;
 }
 
+/* Estiliza o último parágrafo filho direto de .titulo-secao */
 .titulo-secao > p:last-child {
     color: var(--cor-fundo2);
     line-height: 1.6;
@@ -214,6 +242,7 @@ a {
 
 /* GRID DOS CARTÕES */
 
+/* Grade de 2 colunas responsivas centralizada com largura máxima de 1100px */
 .lista-cursos {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -222,6 +251,7 @@ a {
     margin: 0 auto;
 }
 
+/* Card individual de curso com fundo branco, borda sutil e cantos arredondados */
 .card-curso {
     background-color: var(--cor-texto);
     padding: 30px;
@@ -230,11 +260,13 @@ a {
     transition: transform 0.3s, box-shadow 0.3s;
 }
 
+/* Eleva o card e adiciona sombra ao passar o mouse */
 .card-curso:hover {
     transform: translateY(-5px);
     box-shadow: 0 10px 25px var(--cor-sombra);
 }
 
+/* Caixa quadrada arredondada para centralizar o ícone de cada curso */
 .icone-curso {
     width: 55px;
     height: 55px;
@@ -246,43 +278,51 @@ a {
     margin-bottom: 20px;
 }
 
+/* Paleta de fundo e ícone para o curso de Python */
 .python {
     background-color: var(--cor-python-fundo);
     color: var(--cor-python);
 }
 
+/* Paleta de fundo e ícone para o curso de JavaScript */
 .javascript {
     background-color: var(--cor-javascript-fundo);
     color: var(--cor-javascript);
 }
 
+/* Paleta de fundo e ícone para o curso de HTML */
 .html {
     background-color: var(--cor-html-fundo);
     color: var(--cor-html);
 }
 
+/* Paleta de fundo e ícone para o curso de Java */
 .java {
     background-color: var(--cor-java-fundo);
     color: var(--cor-java);
 }
 
+/* Título de cada card de curso */
 .card-curso h3 {
     font-size: 23px;
     margin-bottom: 12px;
 }
 
+/* Parágrafos filhos diretos de .card-curso que não tenham a classe .nivel */
 .card-curso > p:not(.nivel) {
     color: var(--cor-fundo2);
     line-height: 1.7;
     margin-bottom: 20px;
 }
 
+/* Texto indicativo do nível do curso */
 .nivel {
     font-size: 13px;
     color: var(--cor-fundo2);
     margin-bottom: 25px;
 }
 
+/* Link de ação dentro do card alinhando texto e ícone com Flexbox */
 .link-curso {
     display: inline-flex;
     align-items: center;
@@ -292,10 +332,12 @@ a {
     transition: color 0.3s;
 }
 
+/* Muda a cor do link do curso no hover */
 .link-curso:hover {
     color: var(--cor-link-hover);
 }
 
+/* Rodapé do site com fundo escuro, texto branco e alinhamento centralizado */
 footer {
     background-color: var(--cor-fundo);
     color: var(--cor-texto);
@@ -306,28 +348,35 @@ footer {
 
 /* ADAPTAÇÃO PARA CELULARES */
 
+/* Ajustes responsivos aplicados em telas com largura máxima de 650px */
 @media (max-width: 650px) {
 
+    /* Reduz o padding lateral e vertical do hero em telas menores */
     .hero {
         padding: 65px 6%;
     }
 
+    /* Ajusta o tamanho da fonte da descrição em telas pequenas */
     .descricao {
         font-size: 16px;
     }
 
+    /* Reduz o espaçamento interno da seção de cursos no mobile */
     .secao-cursos {
         padding: 60px 6%;
     }
 
+    /* Reduz o tamanho do título da seção de cursos no mobile */
     .titulo-secao h2 {
         font-size: 29px;
     }
 
+    /* Transforma a grade de cursos em uma única coluna no mobile */
     .lista-cursos {
         grid-template-columns: 1fr;
     }
 
+    /* Ajusta o padding interno dos cards no mobile */
     .card-curso {
         padding: 25px;
     }

@@ -1,3 +1,4 @@
+/* Centraliza o conteúdo na vertical e na horizontal ocupando 100% da altura da janela (100vh) */
 .container {
     display: flex;
     height: 100vh;
@@ -6,6 +7,7 @@
     background-color: var(--cor-conteudo);
 }
 
+/* Estiliza a caixa do formulário com fundo escuro, bordas arredondadas, sombra e dimensões mínimas */
 .form {
 
     text-align: center;
@@ -17,16 +19,19 @@
     box-shadow: 0 0 8px var(--cor-sombra-botao);
 }
 
+/* Classe auxiliar para adicionar espaçamento superior maior em variações do formulário */
 .form-2 {
     padding: 50px 0 0 0;
 }
 
 
+/* Define a cor e o espaçamento interno do logotipo dentro da caixa do formulário */
 .logo {
     color: var(--cor-conteudo);
     padding: 10px;
 }
 
+/* Alinha o rótulo do campo à esquerda com espaçamentos e cor clara */
 .name {
     text-align: left;
     padding-left: 40px;
@@ -35,6 +40,7 @@
     color: var(--cor-conteudo);
 }
 
+/* Centraliza o campo de entrada (<input>) dentro da linha usando Flexbox */
 .section {
 
     display: flex;
@@ -42,6 +48,7 @@
     justify-content: center;
 }
 
+/* Estiliza os campos de entrada com largura de 80%, preenchimento interno, cantos arredondados e sem borda padrão */
 .input {
     width: 80%;
     display: block;
@@ -51,6 +58,7 @@
 }
 
 
+/* Estiliza o botão de envio com cor de destaque, texto em caixa alta, borda arredondada e transição */
 .button-submit {
     margin-top: 40px;
     width: 80%;
@@ -65,12 +73,14 @@
     transition: 0.5s;
 }
 
+/* Inverte as cores do botão e altera o cursor para mãozinha ao passar o mouse */
 .button-submit:hover {
     background-color: var(--cor-fundo);
     color: var(--cor-destaque);
     cursor: pointer;
 }
 
+/* Estiliza o elemento de mensagem de feedback (ex.: erro de validação) em vermelho claro */
 #message {
     color: rgb(253, 70, 70);
     font-size: 14px;

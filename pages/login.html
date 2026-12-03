@@ -1,49 +1,73 @@
+<!-- Declara que o documento utiliza o padrão HTML5 -->
 <!DOCTYPE html>
+<!-- Inicia o documento HTML (atributo lang definido como "en" no código original) -->
 <html lang="en">
 
+<!-- Cabeçalho da página: metadados, título e importação de folhas de estilo -->
 <head>
+    <!-- Define a codificação de caracteres UTF-8 -->
     <meta charset="UTF-8">
+    <!-- Configura a viewport para adaptação em telas móveis e desktops -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título exibido na aba do navegador -->
     <title>Login</title>
 
 
+    <!-- Importa a folha de estilos global do site -->
     <link rel="stylesheet" href="../css/styles.css">
+    <!-- Importa a folha de estilos das páginas de cursos -->
     <link rel="stylesheet" href="../css/cursos.css">
+    <!-- Importa a folha de estilos específica da tela de login -->
     <link rel="stylesheet" href="../css/login.css">
 
 
 </head>
 
+<!-- Corpo da página com a classe "container" para estilização do layout -->
 <body class="container">
 
+    <!-- Caixa principal que envolve a marca, o formulário e as mensagens -->
     <div class="form">
+        <!-- Título/marca do site; o <span> permite estilização separada de "Dev" -->
         <h3 class="logo"><span>Dev</span>Aprender</h3>
+        <!-- Formulário de login identificado por id="formLogin" para manipulação via JavaScript -->
         <form id="formLogin">
 
+            <!-- Contêiner do rótulo do campo de e-mail -->
             <div class="name">
+                <!-- Associa o rótulo ao campo de entrada com id="email" -->
                 <label for="email">E-mail</label>
             </div>
+            <!-- Contêiner do campo de entrada de e-mail -->
             <div class="section">
+                <!-- Campo de e-mail com validação nativa do tipo email, name e id para acesso no DOM/JS -->
                 <input class="input" type="email" name="email" id="email">
             </div>
 
 
+            <!-- Contêiner do rótulo do campo de senha -->
             <div class="name">
+                <!-- Associa o rótulo ao campo de entrada com id="password" -->
                 <label for="password">Senha</label>
             </div>
+            <!-- Contêiner do campo de entrada de senha -->
             <div class="section">
+                <!-- Campo de senha (oculta os caracteres digitados) com name e id para acesso no DOM/JS -->
                 <input class="input" type="password" name="password" id="password">
             </div>
 
 
+            <!-- Botão que submete o formulário (type="submit") -->
             <button class="button-submit" type="submit">Entrar</button>
 
         </form>
 
+        <!-- Texto de chamada para usuários sem conta, com link para a página de cadastro -->
         <p class="message-register">Ainda não é cadastrado? <span><a id="register"
                     href="/pages/cadastro.html">Cadastrar-se</a></span></p>
 
 
+        <!-- Parágrafo vazio reservado para exibir mensagens de feedback (erro, sucesso ou validação) via JavaScript -->
         <p id="message"></p>
 
     </div>
@@ -53,14 +77,18 @@
 
 
 
+    <!-- Tag </div> extra presente no código original -->
     </div>
 
 
 
 
 
+    <!-- Importa e executa o script JavaScript responsável pela lógica de login -->
     <script src="/js/login/script.js"></script>
 
+<!-- Fecha o corpo da página -->
 </body>
 
+<!-- Encerra o documento HTML -->
 </html>

@@ -1,38 +1,58 @@
+<!-- Define que o documento segue o padrão HTML5 -->
 <!DOCTYPE html>
+<!-- Inicia o documento HTML e define o idioma principal da página como português do Brasil -->
 <html lang="pt-br">
 
+<!-- Cabeçalho do documento: contém metadados, título da aba e importação de estilos (não aparece diretamente na área visual da página) -->
 <head>
+    <!-- Garante a codificação UTF-8 para suportar acentos e caracteres especiais corretamente -->
     <meta charset="UTF-8">
+    <!-- Configura a viewport para que o layout se adapte à largura da tela em dispositivos móveis e desktops -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- Define o título exibido na aba ou janela do navegador -->
     <title>Curso de HTML e CSS | DevAprender</title>
 
+    <!-- Importa a folha de estilos global do site (caminho relativo subindo um nível de pasta para acessar /css) -->
     <link rel="stylesheet" href="../css/styles.css">
+    <!-- Importa a folha de estilos específica para as páginas de cursos -->
     <link rel="stylesheet" href="../css/cursos.css">
 </head>
 
+<!-- Corpo do documento: contém todo o conteúdo visível da página web -->
 <body>
 
+    <!-- Cabeçalho principal da página com a barra de navegação -->
     <header class="navbar">
 
+        <!-- Título/marca do site; o <span> permite estilizar "Dev" separadamente de "Aprender" via CSS -->
         <h3 class="logo"><span>Dev</span>Aprender</h3>
 
+        <!-- Contêiner semântico para os links de navegação -->
         <nav>
+            <!-- Lista não ordenada com os itens do menu principal -->
             <ul class="navigation">
+                <!-- Link para a página inicial na raiz/pasta superior -->
                 <li><a href="../index.html">Início</a></li>
+                <!-- Link para a seção de id="cursos" dentro da página index.html -->
                 <li><a href="../index.html#cursos">Cursos</a></li>
+                <!-- Link placeholder (#) sem destino definido no momento -->
                 <li><a href="#">Artigos</a></li>
             </ul>
         </nav>
 
     </header>
 
+    <!-- Conteúdo principal e único da página -->
     <main>
 
+        <!-- Seção de introdução/cabeçalho do curso -->
         <section class="apresentacao-curso">
 
+            <!-- Título principal da página do curso -->
             <h1>HTML e CSS</h1>
 
+            <!-- Descrição curta do objetivo do curso -->
             <p>
                 Aprenda a estruturar páginas web com HTML e estilizar
                 interfaces modernas com CSS.
@@ -40,21 +60,30 @@
 
         </section>
 
+        <!-- Seção que agrupa os módulos e aulas do curso -->
         <section class="conteudo-curso">
 
+            <!-- Subtítulo da seção de grade curricular -->
             <h2>Conteúdo do curso</h2>
 
+            <!-- Bloco expansível nativo do HTML (<details>) representando um módulo do curso -->
             <details class="modulo">
 
+                <!-- Cabeçalho clicável que abre ou fecha o <details> do módulo -->
                 <summary>
                     <h3>Módulo HTML</h3>
                 </summary>
 
+                <!-- Contêiner que agrupa todas as aulas deste módulo -->
                 <div class="aulas-modulo">
 
+                    <!-- Item expansível individual para a Aula 01 -->
                     <details class="aula">
+                        <!-- Título clicável da aula -->
                         <summary>Aula 01 - Criando Novo Projeto</summary>
+                        <!-- Contêiner do player de vídeo da aula -->
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo do YouTube via URL /embed/; allowfullscreen permite modo tela cheia -->
                             <iframe
                                 src="https://www.youtube.com/embed/sj0p9O85AIg"
                                 title="Aula 01 - Criando Novo Projeto"
@@ -63,9 +92,11 @@
                         </div>
                     </details>
 
+                    <!-- Item expansível individual para a Aula 02 -->
                     <details class="aula">
                         <summary>Aula 02 - Estrutura Básica</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo da Aula 02 do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/MOd8PCyEB88"
                                 title="Aula 02 - Estrutura Básica"
@@ -74,9 +105,11 @@
                         </div>
                     </details>
 
+                    <!-- Item expansível individual para a Aula 03 -->
                     <details class="aula">
                         <summary>Aula 03 - Meta Tags, Cabeçalho e Parágrafo</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo da Aula 03 do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/1ntb19o-2MI"
                                 title="Aula 03 - Meta Tags, Cabeçalho e Parágrafo"
@@ -85,9 +118,11 @@
                         </div>
                     </details>
 
+                    <!-- Item expansível individual para a Aula 04 -->
                     <details class="aula">
                         <summary>Aula 04 - Formatação de Texto</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo da Aula 04 do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/RiGo7BN1Wps"
                                 title="Aula 04 - Formatação de Texto"
@@ -96,9 +131,11 @@
                         </div>
                     </details>
 
+                    <!-- Item expansível individual para a Aula 05 -->
                     <details class="aula">
                         <summary>Aula 05 - Elementos de Critação</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo da Aula 05 do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/bzWtE7GFi0Y"
                                 title="Aula 05 - Elementos de Critação"
@@ -107,9 +144,11 @@
                         </div>
                     </details>
 
+                    <!-- Item expansível individual para a Aula 06 -->
                     <details class="aula">
                         <summary>Aula 06 - Comentários</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo da Aula 06 do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/Sl0edqPVrGg"
                                 title="Aula 06 - Comentários"
@@ -118,9 +157,11 @@
                         </div>
                     </details>
 
+                    <!-- Item expansível individual para a Aula 07 -->
                     <details class="aula">
                         <summary>Aula 07 - Links</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo da Aula 07 do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/eb5tPfOeexI"
                                 title="Aula 07 - Links"
@@ -129,9 +170,11 @@
                         </div>
                     </details>
 
+                    <!-- Item expansível individual para a Aula 08 -->
                     <details class="aula">
                         <summary>Aula 08 - Tudo Sobre Imagens</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo da Aula 08 do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/2FvW812Up1U"
                                 title="Aula 08 - Tudo Sobre Imagens"
@@ -140,9 +183,11 @@
                         </div>
                     </details>
 
+                    <!-- Item expansível individual para a Aula 09 -->
                     <details class="aula">
                         <summary>Aula 09 - Tabelas</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo da Aula 09 do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/tTUdJlcjEo4"
                                 title="Aula 09 - Tabelas"
@@ -151,9 +196,11 @@
                         </div>
                     </details>
 
+                    <!-- Item expansível individual para a Aula 10 -->
                     <details class="aula">
                         <summary>Aula 10 - Listas</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo da Aula 10 do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/0pShBr4Qmt0"
                                 title="Aula 10 - Listas"
@@ -162,9 +209,11 @@
                         </div>
                     </details>
 
+                    <!-- Item expansível individual para a Aula 11 -->
                     <details class="aula">
                         <summary>Aula 11 - Inframes</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo da Aula 11 do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/448sdzWsnMs"
                                 title="Aula 11 - Inframes"
@@ -173,9 +222,11 @@
                         </div>
                     </details>
 
+                    <!-- Item expansível individual para a Aula 12 -->
                     <details class="aula">
                         <summary>Aula 12 - Formulários</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo da Aula 12 do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/7eZJFftCbVQ"
                                 title="Aula 12 - Formulários"
@@ -184,9 +235,11 @@
                         </div>
                     </details>
 
+                    <!-- Item expansível individual para a Aula 13 -->
                     <details class="aula">
                         <summary>Aula 13 - Áudio</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo da Aula 13 do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/ImZoGl-pjVw"
                                 title="Aula 13 - Áudio"
@@ -195,9 +248,11 @@
                         </div>
                     </details>
 
+                    <!-- Item expansível individual para a Aula 14 -->
                     <details class="aula">
                         <summary>Aula 14 - Vídeos</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo da Aula 14 do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/BwDPP6mfdWU"
                                 title="Aula 14 - Vídeos"
@@ -206,9 +261,11 @@
                         </div>
                     </details>
 
+                    <!-- Item expansível individual para a Aula 15 -->
                     <details class="aula">
                         <summary>Aula 15 - Div e HTML Semântico</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo da Aula 15 do YouTube -->
                             <iframe
                                 src="https://www.youtube.com/embed/B2ZiOfoQ4wI"
                                 title="Aula 15 - Div e HTML Semântico"
@@ -219,19 +276,25 @@
 
                 </div>
 
+            <!-- Fecha o bloco expansível do Módulo HTML -->
             </details>
 
+            <!-- Bloco expansível nativo do HTML (<details>) representando o segundo módulo do curso -->
             <details class="modulo">
 
+                <!-- Cabeçalho clicável que abre ou fecha o Módulo CSS -->
                 <summary>
                     <h3>Módulo CSS</h3>
                 </summary>
 
+                <!-- Contêiner que agrupa todas as aulas do Módulo CSS -->
                 <div class="aulas-modulo">
 
+                    <!-- Aula 01 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 01 - O que é CSS e CSS Inline</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/HtVRRHoASes"
                                 title="Aula 01 - O que é CSS e CSS Inline"
@@ -240,9 +303,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 02 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 02 - CSS Interno (Incorporado na Página)</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/tspCQqKLTbY"
                                 title="Aula 02 - CSS Interno (Incorporado na Página)"
@@ -251,9 +316,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 03 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 03 - CSS Externo</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/U4LdM3aXxeU"
                                 title="Aula 03 - CSS Externo"
@@ -262,9 +329,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 04 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 04 - Seletores e Classes</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/ZMfNFAPlcpo"
                                 title="Aula 04 - Seletores e Classes"
@@ -273,9 +342,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 05 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 05 - Propriedade Color</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/0vjvtaVknRc"
                                 title="Aula 05 - Propriedade Color"
@@ -284,9 +355,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 06 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 06 - Propriedade Background</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/aTcE4KGZsMM"
                                 title="Aula 06 - Propriedade Background"
@@ -295,9 +368,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 07 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 07 - Propriedade Border</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/zfrIsnax1nA"
                                 title="Aula 07 - Propriedade Border"
@@ -306,9 +381,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 08 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 08 - Propriedade Margin</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/X43kYX2vqaI"
                                 title="Aula 08 - Propriedade Margin"
@@ -317,9 +394,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 09 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 09 - Propriedade Padding e Criando Um Botão</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/WmO5xce__ww"
                                 title="Aula 09 - Propriedade Padding e Criando Um Botão"
@@ -328,9 +407,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 10 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 10 - Propriedade Width e Height</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/oSm3aOswjxs"
                                 title="Aula 10 - Propriedade Width e Height"
@@ -339,9 +420,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 11 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 11 - Propriedade Text</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/TrknyZa9-x4"
                                 title="Aula 11 - Propriedade Text"
@@ -350,9 +433,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 12 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 12 - Propriedade Font</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/Ez40S3jaNSU"
                                 title="Aula 12 - Propriedade Font"
@@ -361,9 +446,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 13 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 13 - Estilização de Links</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/eJuofyUS7Jw"
                                 title="Aula 13 - Estilização de Links"
@@ -372,9 +459,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 14 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 14 - Propriedade Display</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/T6RPyXcuLj4"
                                 title="Aula 14 - Propriedade Display"
@@ -383,9 +472,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 15 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 15 - Propriedade Max-Width</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/6mHbKDghkv8"
                                 title="Aula 15 - Propriedade Max-Width"
@@ -394,9 +485,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 16 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 16 - Propriedade Position</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/wQmqFdNKijc"
                                 title="Aula 16 - Propriedade Position"
@@ -405,9 +498,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 17 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 17 - Propriedade Overflow</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/Wnz7zeIG3Qo"
                                 title="Aula 17 - Propriedade Overflow"
@@ -416,9 +511,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 18 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 18 - Propriedade Float</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/gRh3K23aHv8"
                                 title="Aula 18 - Propriedade Float"
@@ -427,9 +524,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 19 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 19 - Propriedade Opacity</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/-MxUg_gHhmA"
                                 title="Aula 19 - Propriedade Opacity"
@@ -438,9 +537,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 20 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 20 - Efeito Dropdown</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/9Rrr2MwbOXc"
                                 title="Aula 20 - Efeito Dropdown"
@@ -449,9 +550,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 21 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 21 - Especificidade CSS</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/AHsuA7OV_5U"
                                 title="Aula 21 - Especificidade CSS"
@@ -460,9 +563,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 22 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 22 - Regra Important</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/hJZx3JstBG4"
                                 title="Aula 22 - Regra Important"
@@ -471,9 +576,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 23 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 23 - Efeito Gradiente</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/JFdIBcvju7U"
                                 title="Aula 23 - Efeito Gradiente"
@@ -482,9 +589,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 24 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 24 - Propriedades Text Shadow e Box Shadow</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/J5vtATyHV2Y"
                                 title="Aula 24 - Propriedades Text Shadow e Box Shadow"
@@ -493,9 +602,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 25 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 25 - Efeitos de Texto</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/F-oBI66MgIk"
                                 title="Aula 25 - Efeitos de Texto"
@@ -504,9 +615,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 26 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 26 - Media Queries</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/SnZzWV120X4"
                                 title="Aula 26 - Media Queries"
@@ -515,9 +628,11 @@
                         </div>
                     </details>
 
+                    <!-- Aula 27 do Módulo CSS -->
                     <details class="aula">
                         <summary>Aula 27 - Flexbox</summary>
                         <div class="video-aula">
+                            <!-- Incorpora o vídeo via <iframe> -->
                             <iframe
                                 src="https://www.youtube.com/embed/NQTU9hEStD8"
                                 title="Aula 27 - Flexbox"
@@ -528,16 +643,21 @@
 
                 </div>
 
+            <!-- Fecha o bloco expansível do Módulo CSS -->
             </details>
 
         </section>
 
     </main>
 
+    <!-- Rodapé da página -->
     <footer>
+        <!-- Texto de direitos autorais exibido no rodapé -->
         <p>© Curso Para Iniciantes DevAprender</p>
     </footer>
 
+<!-- Fecha o corpo da página -->
 </body>
 
+<!-- Encerra o documento HTML -->
 </html>

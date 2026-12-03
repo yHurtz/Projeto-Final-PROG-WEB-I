@@ -1,52 +1,79 @@
+<!-- Declara que o documento utiliza o padrão HTML5 -->
 <!DOCTYPE html>
+<!-- Inicia o documento HTML (atributo lang definido como "en" no código original) -->
 <html lang="en">
 
+<!-- Cabeçalho da página: metadados, título e importação de folhas de estilo -->
 <head>
+    <!-- Define a codificação de caracteres UTF-8 -->
     <meta charset="UTF-8">
+    <!-- Configura a viewport para adaptação em telas móveis e desktops -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título exibido na aba do navegador -->
     <title>Cadastro</title>
 
 
+    <!-- Importa a folha de estilos global do site -->
     <link rel="stylesheet" href="../css/styles.css">
+    <!-- Importa a folha de estilos das páginas de cursos -->
     <link rel="stylesheet" href="../css/cursos.css">
+    <!-- Importa a folha de estilos específica da página de cadastro -->
     <link rel="stylesheet" href="../css/cadastro.css">
 
 
 </head>
 
+<!-- Corpo da página com a classe "container" para estilização do layout -->
 <body class="container">
 
+    <!-- Caixa principal que envolve o título/marca e o formulário de cadastro -->
     <div class="form">
+        <!-- Título/marca do site; o <span> permite estilização separada de "Dev" -->
         <h3 class="logo"><span>Dev</span>Aprender</h3>
+        <!-- Formulário de cadastro identificado por id="formCadastro" para manipulação via JavaScript -->
         <form id="formCadastro">
 
 
+            <!-- Contêiner do rótulo do campo de nome -->
             <div class="name">
+                <!-- Associa o rótulo ao campo de entrada com id="name" -->
                 <label for="name">Nome</label>
             </div>
+            <!-- Contêiner do campo de entrada de nome -->
             <div class="section">
+                <!-- Campo de texto para o nome do usuário, com name e id para acesso no DOM/JS -->
                 <input class="input" type="text" name="name" id="name">
             </div>
 
 
+            <!-- Contêiner do rótulo do campo de e-mail -->
             <div class="name">
+                <!-- Associa o rótulo ao campo de entrada com id="email" -->
                 <label for="email">E-mail</label>
             </div>
+            <!-- Contêiner do campo de entrada de e-mail -->
             <div class="section">
+                <!-- Campo de e-mail com validação nativa do tipo email, name e id para acesso no DOM/JS -->
                 <input class="input" type="email" name="email" id="email">
             </div>
 
 
+            <!-- Contêiner do rótulo do campo de senha -->
             <div class="name">
+                <!-- Associa o rótulo ao campo de entrada com id="password" -->
                 <label for="password">Senha</label>
             </div>
+            <!-- Contêiner do campo de entrada de senha -->
             <div class="section">
+                <!-- Campo de senha (oculta os caracteres digitados) com name e id para acesso no DOM/JS -->
                 <input class="input" type="password" name="password" id="password">
             </div>
 
+            <!-- Parágrafo vazio reservado para exibir mensagens de feedback (erro, sucesso ou validação) via JavaScript -->
             <p id="message"></p>
 
 
+            <!-- Botão que envia o formulário (type="submit") -->
             <button class="button-submit" type="submit">Cadastrar</button>
 
         </form>
@@ -56,6 +83,7 @@
 
 
 
+    <!-- Fecha o contêiner principal <div class="form"> -->
     </div>
 
 
@@ -63,14 +91,18 @@
 
 
 
+    <!-- Tag </div> extra presente no código original -->
     </div>
 
 
 
 
 
+    <!-- Importa e executa o script JavaScript responsável pela lógica de cadastro -->
     <script src="/js/cadastro/script.js"></script>
 
+<!-- Fecha o corpo da página -->
 </body>
 
+<!-- Encerra o documento HTML -->
 </html>

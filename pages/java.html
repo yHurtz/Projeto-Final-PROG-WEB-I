@@ -1,38 +1,63 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 
 <head>
+    <!-- Define o conjunto de caracteres para permitir acentos e caracteres especiais -->
     <meta charset="UTF-8">
+
+    <!-- Permite que a página se adapte a diferentes tamanhos de tela, como celulares e computadores -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <!-- Define o título que será exibido na aba do navegador -->
     <title>Curso de Java | DevAprender</title>
 
+    <!-- Importa o arquivo CSS principal, responsável pela estilização geral do site -->
+    <!-- O ../ significa que o navegador deve voltar uma pasta para localizar o diretório css -->
     <link rel="stylesheet" href="../css/styles.css">
+
+    <!-- Importa o arquivo CSS específico das páginas de cursos -->
     <link rel="stylesheet" href="../css/cursos.css">
 </head>
 
 <body>
 
+    <!-- HEADER: Define o cabeçalho da página, onde ficam o logotipo e o menu de navegação -->
     <header class="navbar">
 
+        <!-- Exibe o nome do site. A tag span permite destacar a palavra Dev com uma estilização diferente -->
         <h3 class="logo"><span>Dev</span>Aprender</h3>
 
+        <!-- NAV: Define a área de navegação da página -->
         <nav>
+
+            <!-- UL: Cria uma lista não ordenada para organizar os links do menu -->
             <ul class="navigation">
+
+                <!-- LI: Representa um item da lista. Este link direciona o usuário para a página inicial -->
                 <li><a href="../index.html">Início</a></li>
+
+                <!-- Direciona o usuário para a seção de cursos da página inicial -->
+                <!-- O #cursos indica o elemento que possui id="cursos" -->
                 <li><a href="../index.html#cursos">Cursos</a></li>
+
+                <!-- Link provisório para a área de artigos -->
                 <li><a href="#">Artigos</a></li>
             </ul>
         </nav>
 
     </header>
 
+    <!-- MAIN: Agrupa todo o conteúdo principal da página do curso -->
     <main>
 
+        <!-- SECTION: Seção responsável pela apresentação inicial do curso -->
         <section class="apresentacao-curso">
 
+            <!-- H1: Define o título principal da página, identificando o curso apresentado -->
             <h1>Java</h1>
 
+            <!-- P: Apresenta uma descrição sobre a proposta e os assuntos abordados no curso -->
             <p>
                 Uma visão introdutória e prática para orientar os primeiros passos
                 nos fundamentos e na Programação Orientada a Objetos em Java.
@@ -40,21 +65,38 @@
 
         </section>
 
+        <!-- SECTION: Seção responsável por apresentar os módulos e as aulas disponíveis -->
         <section class="conteudo-curso">
 
+            <!-- H2: Define o título secundário que identifica a área de conteúdos do curso -->
             <h2>Conteúdo do curso</h2>
 
+            <!-- DETAILS: Cria uma área expansível que permite abrir ou fechar o conteúdo de um módulo -->
+            <!-- A classe modulo permite personalizar a aparência desse elemento através do CSS -->
             <details class="modulo">
 
+                <!-- SUMMARY: Define o título clicável do módulo -->
+                <!-- Ao clicar nesse título, o usuário consegue expandir ou recolher o conteúdo -->
                 <summary>
                     <h3>Módulo Inicial - Orientação em Java</h3>
                 </summary>
 
+                <!-- DIV: Agrupa as aulas pertencentes ao módulo -->
                 <div class="aulas-modulo">
 
+                    <!-- DETAILS: Cria uma área expansível para a aula do módulo -->
                     <details class="aula">
+
+                        <!-- SUMMARY: Apresenta o título da aula e permite abrir ou fechar seu conteúdo -->
                         <summary>JAVA para INICIANTES | Fundamentos + Programação Orientada Objetos</summary>
+
+                        <!-- DIV: Área destinada à exibição do vídeo da aula -->
                         <div class="video-aula">
+
+                            <!-- IFRAME: Permite incorporar um vídeo externo do YouTube diretamente na página -->
+                            <!-- O atributo src contém o endereço utilizado para carregar o vídeo -->
+                            <!-- O atributo title fornece uma descrição do conteúdo para melhorar a acessibilidade -->
+                            <!-- O atributo allowfullscreen permite que o vídeo seja reproduzido em tela cheia -->
                             <iframe
                                 src="https://www.youtube.com/embed/nODe5lFcGpg"
                                 title="JAVA para INICIANTES | Fundamentos + Programação Orientada Objetos"
@@ -71,7 +113,10 @@
 
     </main>
 
+    <!-- FOOTER: Define o rodapé da página, localizado após o conteúdo principal -->
     <footer>
+
+        <!-- Exibe uma informação de direitos autorais e o nome do projeto -->
         <p>© Curso Para Iniciantes DevAprender</p>
     </footer>
 

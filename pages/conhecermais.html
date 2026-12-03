@@ -1,52 +1,81 @@
+<!-- Declara que o documento utiliza o padrão HTML5 -->
 <!DOCTYPE html>
+<!-- Inicia o documento HTML e define o idioma como português do Brasil -->
 <html lang="pt-br">
 
+<!-- Cabeçalho técnico da página: metadados, título e folhas de estilo -->
 <head>
+    <!-- Define a codificação de caracteres UTF-8 -->
     <meta charset="UTF-8">
+    <!-- Garante escalonamento adequado em telas móveis e desktops -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título exibido na aba do navegador -->
     <title>Conhecer Mais - DevAprender</title>
+    <!-- Importa a folha de estilos global do site -->
     <link rel="stylesheet" href="../css/styles.css">
+    <!-- Importa a biblioteca externa Font Awesome (v6.5.2) para ícones vetoriais -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
+<!-- Corpo da página: conteúdo visível ao usuário -->
 <body>
+    <!-- Barra de navegação superior do site -->
     <header class="navbar">
+        <!-- Nome/marca do projeto; o <span> permite estilização distinta de "Dev" -->
         <h3 class="logo"><span>Dev</span>Aprender</h3>
+        <!-- Menu de navegação principal -->
         <nav>
+            <!-- Lista de links de navegação -->
             <ul class="navigation">
+                <!-- Link para a página inicial -->
                 <li><a href="../index.html">Início</a></li>
+                <!-- Link que leva à seção #cursos na index.html e recebe a classe link-cursos -->
                 <li><a href="../index.html#cursos" class="link-cursos">Cursos</a></li>
+                <!-- Link para a própria página atual (conhecer-mais.html) -->
                 <li><a href="conhecer-mais.html">Conhecer Mais</a></li>
             </ul>
         </nav>
 
+        <!-- Área direita da navbar com botão de ação e ícones -->
         <div class="acoes-navbar">
+            <!-- Botão de chamada para ação direcionando para a seção de cursos -->
             <a class="button-navbar" href="../index.html#cursos">Começar Agora</a>
 
+            <!-- Grupo de ícones utilitários na barra superior -->
             <div class="icones-navbar">
+                <!-- Botão/link de pesquisa com aria-label para acessibilidade (leitura de tela) -->
                 <a href="#" aria-label="Pesquisar">
+                    <!-- Ícone de lupa do Font Awesome -->
                     <i class="fa-solid fa-magnifying-glass"></i>
                 </a>
 
+                <!-- Botão/link de conta do usuário com aria-label para acessibilidade -->
                 <a href="#" aria-label="Minha conta">
+                    <!-- Ícone de usuário do Font Awesome -->
                     <i class="fa-regular fa-user"></i>
                 </a>
             </div>
         </div>
     </header>
     
+<!-- Conteúdo principal da página -->
 <main>
 
     <!-- Cabeçalho (Hero) simplificado -->
+    <!-- Seção de destaque inicial identificável pelo id="inicio" -->
     <section class="hero" id="inicio">
+        <!-- Contêiner interno do conteúdo do hero -->
         <div class="hero-conteudo">
+            <!-- Rótulo/subtítulo superior da seção -->
             <p class="subtitulo">QUEM SOMOS</p>
 
+            <!-- Título principal em destaque; <br> quebra linha e <span> permite destaque visual -->
             <h1>
                 Conheça mais sobre<br>
                 <span>o nosso site.</span>
             </h1>
 
+            <!-- Parágrafo descritivo sobre a proposta da plataforma -->
             <p class="descricao">
                 Descubra a nossa proposta e saiba como o nosso portal foi criado para ajudar você a dar os primeiros passos na programação.
             </p>
@@ -54,42 +83,56 @@
     </section>
 
     <!-- Seção Branca com todo o conteúdo informativo detalhado -->
+    <!-- Seção reutilizando a classe secao-cursos, com id="proposito" e espaçamento interno inline -->
     <section class="secao-cursos" id="proposito" style="padding: 80px 8%;">
 
+        <!-- Contêiner centralizado com largura máxima de 900px e cor de texto baseada na variável CSS --cor-fundo -->
         <div style="max-width: 900px; margin: 0 auto; color: var(--cor-fundo);">
             
+            <!-- Cabeçalho textual da seção informativa com alinhamento à esquerda -->
             <div class="titulo-secao" style="text-align: left; margin-bottom: 35px;">
+                <!-- Subtítulo introdutório -->
                 <p class="subtitulo">SUA JORNADA COMEÇA AQUI</p>
+                <!-- Título com tamanho responsivo via clamp() (mínimo 28px, fluido 4vw, máximo 42px) -->
                 <h2 style="font-size: clamp(28px, 4vw, 42px); margin-bottom: 15px; line-height: 1.2;">
                     Inspirando novos talentos. Moldando o futuro da tecnologia.
                 </h2>
+                <!-- Parágrafo de apresentação com tamanho de 18px e cor vinda da variável --cor-fundo2 -->
                 <p style="font-size: 18px; line-height: 1.7; color: var(--cor-fundo2);">
                     Desenvolvido para transformar o aprendizado de tecnologia em uma jornada acessível e instigante, nosso portal foi projetado especialmente para quem deseja dar os primeiros passos na criação de softwares, sites e aplicações.
                 </p>
             </div>
 
+            <!-- Caixa/card informativo com fundo, borda, cantos arredondados e sombra definidos via CSS inline e variáveis -->
             <div style="background-color: var(--cor-texto); padding: 40px; border: 1px solid var(--cor-borda); border-radius: 15px; box-shadow: 0 10px 25px var(--cor-sombra);">
                 
+                <!-- Subtítulo interno do card -->
                 <h3 style="font-size: 24px; margin-bottom: 20px; color: var(--cor-fundo);">
                     Facilitando o entendimento e explorando o conhecimento
                 </h3>
 
+                <!-- Primeiro parágrafo explicativo do card -->
                 <p style="font-size: 16px; line-height: 1.7; color: var(--cor-fundo2); margin-bottom: 20px;">
                     Acreditamos que programar é uma habilidade transformadora e que qualquer pessoa, com a orientação certa, pode dominar a lógica e a linguagem dos computadores. Nosso portal foi planejado para descomplicar a programação desde o zero.
                 </p>
 
+                <!-- Chamada em negrito (<strong>) para os tópicos de benefícios da plataforma -->
                 <p style="font-size: 16px; line-height: 1.7; color: var(--cor-fundo2); margin-bottom: 15px;">
                     <strong>O que você terá acesso em nossa plataforma:</strong>
                 </p>
 
+                <!-- Lista visual de tópicos usando quebras de linha (<br>) dentro de um parágrafo -->
                 <p style="font-size: 16px; line-height: 1.8; color: var(--cor-fundo2); margin-bottom: 25px;">
-                    • <strong>Videoaulas Práticas:</strong> Conteúdos em vídeo objetivos e dinâmicos para cada linguagem listada, feitos para alinhar teoria e prática e permitir que você acompanhe os códigos passo a passo.<br>
-                    • <strong>Módulos por Linguagem:</strong> Trilhas organizadas e divididas em módulos progressivos, garantindo uma evolução segura do nível básico até as primeiras aplicações reais.<br>
-                    • <strong>Foco na sua Formação:</strong> Um espaço pensado para despertar seu interesse, facilitar o aprendizado e preparar novos programadores para o mercado.
+- <strong>Videoaulas Práticas:</strong> Conteúdos em vídeo objetivos e dinâmicos para cada linguagem listada, feitos para alinhar teoria e prática e permitir que você acompanhe os códigos passo a passo.<br>
+- <strong>Módulos por Linguagem:</strong> Trilhas organizadas e divididas em módulos progressivos, garantindo uma evolução segura do nível básico até as primeiras aplicações reais.<br>
+- <strong>Foco na sua Formação:</strong> Um espaço pensado para despertar seu interesse, facilitar o aprendizado e preparar novos programadores para o mercado.
                 </p>
 
+                <!-- Rodapé interno do card usando Flexbox para distribuir a observação e o link de ação -->
                 <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 15px; border-top: 1px solid var(--cor-borda); padding-top: 20px;">
+                    <!-- Texto complementar sobre o público-alvo inicial -->
                     <span style="font-size: 14px; color: var(--cor-fundo2);">Trilha ideal para quem está começando do absoluto zero</span>
+                    <!-- Link para navegar até a seção de cursos, acompanhado de ícone de seta à direita -->
                     <a href="../index.html#cursos" class="link-curso" style="font-size: 16px;">
                         Explorar cursos e linguagens <i class="fa-solid fa-arrow-right"></i>
                     </a>
@@ -103,9 +146,13 @@
 
 </main>
 
+<!-- Rodapé global da página -->
 <footer>
+    <!-- Informação de créditos/copyright -->
     <p>© Curso Para Iniciantes DevAprender</p>
 </footer>
 
+<!-- Fecha o corpo da página -->
 </body>
+<!-- Encerra o documento HTML -->
 </html>
